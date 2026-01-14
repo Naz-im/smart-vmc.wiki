@@ -107,13 +107,13 @@ Prérequis
 
 ### 5.1 Flasher le Firmware
 
-    * Ouvrir le dossier firmware dans VS Code.
+* Ouvrir le dossier firmware dans VS Code.
 
-    * Connecter l'ESP32 en USB.
+* Connecter l'ESP32 en USB.
 
-    * Lancer la tâche PlatformIO: Upload.
+* Lancer la tâche PlatformIO: Upload.
 
-    * Surveiller le moniteur série (115200 bauds) pour voir les logs de démarrage.
+* Surveiller le moniteur série (115200 bauds) pour voir les logs de démarrage.
 
 ### 5.2 Installer l'Application Mobile
 
