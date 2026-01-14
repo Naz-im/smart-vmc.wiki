@@ -89,22 +89,21 @@ Envoie une commande d'action ou de configuration.
 
         {"angle": 45} (Ouvre à un angle précis)
 ```
-        Note : Ces commandes désactivent automatiquement le mode auto.
+Note : Ces commandes désactivent automatiquement le mode auto.
 
-    Changement de Mode :
+Changement de Mode :
 ```
         {"autoMode": true} (Réactive l'automatisme météo)
 ```
-    Configuration des Seuils :
+Configuration des Seuils :
 ```
         {"tMax": 28, "tMin": 19, "aqiMax": 40} (Met à jour les règles d'ouverture)
 ```
 ## 5. Guide d'Installation et de Build
 Prérequis
 
-    * **Hardware** : ESP32 DevKit V1, Servomoteur SG90/MG996R.
-
-    * **Software** : VS Code (PlatformIO), Node.js, Android Studio (SDK).
+* **Hardware** : ESP32 DevKit V1, Servomoteur SG90/MG996R.
+* **Software** : VS Code (PlatformIO), Node.js, Android Studio (SDK).
 
 ### 5.1 Flasher le Firmware
 
@@ -118,7 +117,7 @@ Prérequis
 
 ### 5.2 Installer l'Application Mobile
 
-    Accéder au dossier mobile :
+Accéder au dossier mobile :
 ```Bash
 cd mobile
 npm install
