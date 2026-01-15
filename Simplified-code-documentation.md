@@ -99,35 +99,3 @@ Configuration des Seuils :
 ```
         {"tMax": 28, "tMin": 19, "aqiMax": 40} (Met à jour les règles d'ouverture)
 ```
-## 5. Guide d'Installation et de Build
-Prérequis
-
-* **Hardware** : ESP32 DevKit V1, Servomoteur SG90/MG996R.
-* **Software** : VS Code (PlatformIO), Node.js, Android Studio (SDK).
-
-### 5.1 Flasher le Firmware
-
-* Ouvrir le dossier firmware dans VS Code.
-
-* Connecter l'ESP32 en USB.
-
-* Lancer la tâche PlatformIO: Upload.
-
-* Surveiller le moniteur série (115200 bauds) pour voir les logs de démarrage.
-
-### 5.2 Installer l'Application Mobile
-
-Accéder au dossier mobile :
-```Bash
-cd mobile
-npm install
-```
-
-Lancer le serveur de développement :
-```Bash
-npm start
-```
-Dans un second terminal, déployer sur le device connecté :
-```Bash
-npm run android
-```
