@@ -110,7 +110,7 @@ Vous pouvez accéder à la documentation technique complète de Smart VMC [ici](
 
 Pour valider le bon fonctionnement du projet Smart VMC, nous avons mis en place des tests à plusieurs niveaux couvrant la logique embarquée, l’application mobile et l’intégration du système.
 
-* **Tests unitaires firmware ** : Validation de la logique de décision automatique (ouverture/fermeture selon température et qualité de l’air). Les principaux scénarios nominaux et de protection ont été testés avec succès.
+* **Tests unitaires firmware** : Validation de la logique de décision automatique (ouverture/fermeture selon température et qualité de l’air). Les principaux scénarios nominaux et de protection ont été testés avec succès.
 
 * **Tests unitaires application mobile** : Vérification du bon affichage des états du système, des alertes de sécurité et du comportement de l’interface utilisateur dans les différents modes (manuel/automatique).
 
