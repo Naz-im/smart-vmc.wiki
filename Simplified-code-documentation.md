@@ -117,4 +117,4 @@ Ces fichiers sont disponibles dans le dossier `Impression3DetDecoupe` du projet.
 ### Découpe laser
 
 Nous avons utilisé le site Boxes.py afin de générer le SVG de découpe de notre boîte destinée à contenir la VMC.
-Après cela, nous avons rajouté les détails nécessaires (trou, port usb) grâce au logiciel Inkscape avant de lancer la découpe 
+Après cela, nous avons rajouté les détails nécessaires (trou, port usb) grâce au logiciel Inkscape avant de lancer la découpe.
