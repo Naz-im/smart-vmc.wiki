@@ -99,3 +99,22 @@ Configuration des Seuils :
 ```
         {"tMax": 28, "tMin": 19, "aqiMax": 40} (Met à jour les règles d'ouverture)
 ```
+
+## 5. Impression 3D et Découpe Laser
+
+Afin d'avoir un prototype physique, nous avons fabriqué une petite VMC.
+
+### Impression 3D
+
+Nous avons utilisé le logiciel OpenSCAD afin de modéliser notre VMC en 3 parties:
+
+- Tube de la ventilation
+- Clapet
+- Barre de rotation
+
+Ces fichiers sont disponibles dans le dossier `Impression3DetDecoupe` du projet.
+
+### Découpe laser
+
+Nous avons utilisé le site Boxes.py afin de générer le SVG de découpe de notre boîte destinée à contenir la VMC.
+Après cela, nous avons rajouté les détails nécessaires (trou, port usb) grâce au logiciel Inkscape avant de lancer la découpe 
