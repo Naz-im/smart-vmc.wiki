@@ -95,7 +95,7 @@ Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0�
 
 ### Vidéo de démonstration
 
-<video src="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4" controls="controls" style="max-width: 100%; height: auto;"> Votre navigateur ne supporte pas la lecture de vidéos HTML5. Voici un <a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">lien vers la vidéo</a> à la place.
+<video src="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4" controls="controls" style="max-width: 100%; height: auto;"> IL se peut que votre navigateur ne supporte pas la lecture de vidéos. Voici un <a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">lien vers la vidéo</a> à la place.
 </video>
 
 <a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">
