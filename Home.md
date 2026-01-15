@@ -57,12 +57,15 @@ La communication se fait de la façon suivante :
 | **API Open-Meteo** | Température, qualité de l’air (AQI) |
 
 ## Matériel utilisé
+
+Pour réaliser ce projet, nous avons utilisé l'ensemble des composants suivant.
+
 | Composant | Référence | Rôle |
 |---------|----------|------|
 | Microcontrôleur | ESP32 DevKit V1 | Cerveau du système |
 | Actionneur | Servomoteur (SG90 / MG996R) | Ouverture mécanique du clapet |
 | Alimentation | USB 5V | Alimentation prototype |
-| Divers | Câbles, supports | Intégration |
+| Divers | Câbles, Breadboard, supports | Intégration |
 
 ## Scénario d'Utilisation
 
@@ -95,17 +98,14 @@ Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0�
 
 ### Vidéo de démonstration
 
-<video src="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4" controls="controls" style="max-width: 100%; height: auto;"> IL se peut que votre navigateur ne supporte pas la lecture de vidéos. Voici un <a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">lien vers la vidéo</a> à la place.
-</video>
+La vidéo de démonstration complète de notre projet est téléchargeable en [un clic ici](https://github.com/Naz-im/smart-vmc/blob/master/docs/VideoProject.mp4).
 
-<a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">
-  <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="10"></circle>
-    <polygon points="10 8 16 12 10 16 10 8"></polygon>
-  </svg>
-  <br>
-  <strong>Cliquez ici pour voir la démonstration vidéo</strong>
-</a>
+* **Aide pour le téléchargement** : une fois le lien cliqué, recherchez l'icône de téléchargement à droite entre **Raw** et le **crayon.**
+Au survol, vous verrez l'info bulle **Download raw file.** Vous n'avez qu'à cliquer là-dessus pour lancer le téléchargement.
+
+### Documentation technique
+
+Vous pouvez accéder à la documentation technique complète de Smart VMC [ici](https://github.com/Naz-im/smart-vmc/wiki/Simplified-code-documentation).
 
 ## Budget & charge de travail
 
@@ -117,7 +117,7 @@ L'estimation de notre budget pour ce beau projet est détaillé dans le tableau 
 | ESP32 | 8 € |
 | Servomoteur | 6 € |
 | Câbles & divers | 3 € |
-| **Total** | **≈ 17 €** |
+| **Total** | ** 17 €** |
 
 Quant à la charge de travail, Smart VMC nous a été chronophage. Le tableau suivant en est l'illustration parfaite.
 Sur les **120 heures** passées sur ce projet, la répartition est la suivante.
@@ -175,9 +175,10 @@ L’ajout du support du protocole MQTT ouvrirait la voie à une intégration nat
 
 Actuellement basée sur des seuils fixes, la logique de contrôle automatique pourrait évoluer vers une régulation plus souple. Cette approche permettrait une ouverture progressive et plus fine du clapet de ventilation, ce qui améliorait le confort thermique et réduisant les cycles d’ouverture/fermeture brusques.
 
-**4. Sécurité matérielle et fiabilité**
+**4. Utilisation de VMC réelles (passage du prototype au matériel industriel)**
 
-L’implémentation d’une détection de blocage moteur par mesure du courant consommé permettrait de protéger l’actionneur et le système mécanique. En cas d’obstruction ou de dysfonctionnement, le moteur pourrait être arrêté immédiatement et une alerte envoyée à l’utilisateur.
+Dans la version actuelle du projet, le système de ventilation est représenté par une VMC imprimée en 3D, utilisée comme support de démonstration et de validation fonctionnelle (commande moteur, logique automatique, interaction avec l’application mobile).
+Dans une perspective d’évolution du projet, il serait idéal et préférable d’utiliser des VMC réelles du commerce, conçues pour un usage domestique conforme aux normes de sécurité, de débit d’air et de durabilité.
 
 ### Vision à long terme
 
