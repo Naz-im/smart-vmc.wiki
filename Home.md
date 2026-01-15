@@ -107,6 +107,18 @@ Au survol, vous verrez l'info bulle **Download raw file.** Vous n'avez qu'à cli
 
 Vous pouvez accéder à la documentation technique complète de Smart VMC [ici](https://github.com/Naz-im/smart-vmc/wiki/Simplified-code-documentation).
 
+## Tests
+
+Pour valider le bon fonctionnement du projet Smart VMC, nous avons mis en place des tests à plusieurs niveaux couvrant la logique embarquée, l’application mobile et l’intégration du système.
+
+* **Tests unitaires firmware ** : Validation de la logique de décision automatique (ouverture/fermeture selon température et qualité de l’air). Les principaux scénarios nominaux et de protection ont été testés avec succès.
+
+* **Tests unitaires application mobile** : Vérification du bon affichage des états du système, des alertes de sécurité et du comportement de l’interface utilisateur dans les différents modes (manuel/automatique).
+
+* **Tests d’intégration** : Tests de communication réelle via WiFi permettant de vérifier l’exécution correcte des commandes (ouverture, fermeture, changement de mode) et la synchronisation des états entre l’ESP32 et l’application.
+
+Une documentation complète des tests est disponible [ici](https://github.com/Naz-im/smart-vmc/blob/master/docs/cahierDesCharges.md).
+
 ## Budget & charge de travail
 
 ### Coût matériel
