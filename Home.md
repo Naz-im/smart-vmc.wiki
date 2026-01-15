@@ -117,7 +117,7 @@ L'estimation de notre budget pour ce beau projet est détaillé dans le tableau 
 | ESP32 | 8 € |
 | Servomoteur | 6 € |
 | Câbles & divers | 3 € |
-| **Total** | ** 17 €** |
+| **Total** | **17€** |
 
 Quant à la charge de travail, Smart VMC nous a été chronophage. Le tableau suivant en est l'illustration parfaite.
 Sur les **120 heures** passées sur ce projet, la répartition est la suivante.
@@ -179,6 +179,8 @@ Actuellement basée sur des seuils fixes, la logique de contrôle automatique po
 
 Dans la version actuelle du projet, le système de ventilation est représenté par une VMC imprimée en 3D, utilisée comme support de démonstration et de validation fonctionnelle (commande moteur, logique automatique, interaction avec l’application mobile).
 Dans une perspective d’évolution du projet, il serait idéal et préférable d’utiliser des VMC réelles du commerce, conçues pour un usage domestique conforme aux normes de sécurité, de débit d’air et de durabilité.
+
+
 
 ### Vision à long terme
 
