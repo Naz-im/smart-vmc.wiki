@@ -22,8 +22,8 @@ Notre équipe projet est composé :
 
 Aujourd'hui, l'utilisateur fait face à un compromis permanent :
 * Santé : L'air intérieur est souvent 5 fois plus pollué que l'air extérieur (CO2, COV, humidité).
-* Énergie : Ouvrir les fenêtres en hiver entraîne une perte calorique massive.
-* Pollution extérieure : Ouvrir lors d'un pic de pollution ou de pollen est contre-productif.
+* Énergie : Ouvrir les fenêtres en hiver entraîne une perte énergique massive.
+* Pollution extérieure : Ouvrir lors d'un pic de pollution est contre-productif.
 
 Les systèmes de ventilation classiques ne tiennent que rarement compte :
 * de la qualité de l’air extérieur,
@@ -136,11 +136,13 @@ Le projet repose sur une architecture IoT structurée et réaliste, intégrant c
 
 ### Limites actuelles
 
-* Dépendance à Internet : Le fonctionnement automatique du système repose actuellement sur des APIs météo et de qualité de l’air externes. En l’absence de connexion Internet, le dispositif perd une partie de son intelligence décisionnelle.
+* Dépendance à Internet: Le fonctionnement automatique du système repose actuellement sur des APIs météo et de qualité de l’air externes. En l’absence de connexion Internet, le dispositif perd une partie de son intelligence décisionnelle.
 
 * Absence de capteurs physiques : Dans ce prototype, aucune mesure locale (température, humidité, CO₂) n’est effectuée. Les décisions sont basées uniquement sur des données extérieures, ce qui limite la précision du contrôle de la qualité de l’air intérieur.
 
-* Régulation simplifiée : La logique de décision repose sur des seuils fixes (tout ou rien ou paliers simples). Bien que fonctionnelle, cette approche ne permet pas encore une régulation fine et progressive des flux d’air.
+* Régulation simplifiée: La logique de décision repose sur des seuils fixes (tout ou rien ou paliers simples). Bien que fonctionnelle, cette approche ne permet pas encore une régulation fine et progressive des flux d’air.
+
+* Sécurité: Actuellement tout le monde possédant l'application peut se connecter à l'ESP et modifier le comportement de la VMC *
 
 ## Future Works
 
@@ -159,7 +161,7 @@ L’ajout du support du protocole MQTT ouvrirait la voie à une intégration nat
 
 **3. Régulation avancée du débit d’air**
 
-Actuellement basée sur des seuils fixes, la logique de contrôle pourrait évoluer vers une régulation PID. Cette approche permettrait une ouverture progressive et plus fine du clapet de ventilation, ce qui améliorait le confort thermique et réduisant les cycles d’ouverture/fermeture brusques.
+Actuellement basée sur des seuils fixes, la logique de contrôle automatique pourrait évoluer vers une régulation plus souple. Cette approche permettrait une ouverture progressive et plus fine du clapet de ventilation, ce qui améliorait le confort thermique et réduisant les cycles d’ouverture/fermeture brusques.
 
 **4. Sécurité matérielle et fiabilité**
 
