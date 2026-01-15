@@ -95,10 +95,17 @@ Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0�
 
 ### Vidéo de démonstration
 
-<video src="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4" controls="controls" style="max-width: 100%; height: auto;">
-  Votre navigateur ne supporte pas la lecture de vidéos HTML5. Voici un 
-  <a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">lien vers la vidéo</a> à la place.
+<video src="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4" controls="controls" style="max-width: 100%; height: auto;"> Votre navigateur ne supporte pas la lecture de vidéos HTML5. Voici un <a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">lien vers la vidéo</a> à la place.
 </video>
+
+<a href="https://github.com/Naz-im/smart-vmc/raw/master/docs/VideoProject.mp4">
+  <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"></circle>
+    <polygon points="10 8 16 12 10 16 10 8"></polygon>
+  </svg>
+  <br>
+  <strong>Cliquez ici pour voir la démonstration vidéo</strong>
+</a>
 
 ## Budget & charge de travail
 
