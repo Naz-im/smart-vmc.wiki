@@ -83,7 +83,7 @@ L'objectif ici est de simplifier au maximum l’onboarding sans câble.
 
 L'image ci-dessous montre l'écran de configuration BLE
 
-[Capture de l'écran de configuration BLE]
+![Capture de l'écran de configuration BLE](https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/FirstConnection.png) 
 
 **2. Mode Automatique**
 
@@ -94,7 +94,15 @@ Le système fonctionne sans intervention utilisateur.
 **3. Contrôle Manuel & Réglages**
 
 C'est la phase où l'utilisateur souhaite reprendre la main.
-Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0–100 %) pour régler l'ouverture précise (ex: 45°). L'ordre est envoyé instantanément à l'ESP32 pour être exécuté. Il peut aussi ajuster les seuils de température et de pollution dans l'onglet "Réglages".
+Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0–100°) pour régler l'ouverture précise (ex: 41°). L'ordre est envoyé instantanément à l'ESP32 pour être exécuté. Il peut aussi ajuster les seuils de température et de pollution dans l'onglet **Réglages**.
+
+L'écran de contrôle manuel est représenté par la figure c-dessous.
+
+![Capture de l'écran de contrôle manuel](https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/ManualControl.png) 
+
+Et voici un aperçu de l'onglet **Réglages**.
+
+![Capture de l'écran de réglages](https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/Settings.png) 
 
 ### Vidéo de démonstration
 
