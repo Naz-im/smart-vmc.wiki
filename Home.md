@@ -116,7 +116,7 @@ Pour valider le bon fonctionnement du projet Smart VMC, nous avons mis en place 
 
 * **Tests d’intégration** : Tests de communication réelle via WiFi permettant de vérifier l’exécution correcte des commandes (ouverture, fermeture, changement de mode) et la synchronisation des états entre l’ESP32 et l’application.
 
-Une documentation complète des tests est disponible [ici](https://github.com/Naz-im/smart-vmc/blob/master/docs/cahierDesCharges.md).
+Une documentation complète des tests est disponible [ici](https://github.com/Naz-im/smart-vmc/blob/master/docs/descriptionTests.md).
 
 ## Budget & charge de travail
 
