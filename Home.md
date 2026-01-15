@@ -93,7 +93,7 @@ Le système fonctionne sans intervention utilisateur.
 C'est la phase où l'utilisateur souhaite reprendre la main.
 Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0–100 %) pour régler l'ouverture précise (ex: 45°). L'ordre est envoyé instantanément à l'ESP32 pour être exécuté. Il peut aussi ajuster les seuils de température et de pollution dans l'onglet "Réglages".
 
-[![Vidéo de démonstration du projet Smart VMC](https://github.com/Naz-im/smart-vmc/blob/master/docs/video-preview.png)](https://github.com/Naz-im/smart-vmc/blob/master/docs/Video%20Project.mp4)  
+[![Vidéo de démonstration du projet Smart VMC](https://github.com/Naz-im/smart-vmc/blob/master/docs/video-preview.png)](https://github.com/Naz-im/smart-vmc/blob/master/docs/VideoProject.mp4)  
 
 ## Budget & charge de travail
 
