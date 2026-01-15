@@ -98,6 +98,10 @@ Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0�
 
 ### Vidéo de démonstration
 
+
+https://github.com/user-attachments/assets/53068922-e92f-4113-b0c2-a5b1ff5849e0
+
+
 La vidéo de démonstration complète de notre projet est téléchargeable en [un clic ici](https://github.com/Naz-im/smart-vmc/blob/master/docs/VideoProject.mp4).
 
 * **Aide pour le téléchargement** : une fois le lien cliqué, recherchez l'icône de téléchargement à droite entre **Raw** et le **crayon.**
