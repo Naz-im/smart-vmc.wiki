@@ -59,6 +59,8 @@ La communication se fait de la façon suivante :
 | **WiFi / HTTP** | Fonctionnement nominal, contrôle et monitoring |
 | **API Open-Meteo** | Température, qualité de l’air (AQI) |
 
+La documentation précise du code généré grâce à Doxygen est disponible dans le folder `docs` du projet. [Documentation de code détaillée](https://github.com/Naz-im/smart-vmc/blob/master/docs/Doxyfile.pdf)
+
 ## Matériel utilisé
 
 Pour réaliser ce projet, nous avons utilisé l'ensemble des composants suivant.
