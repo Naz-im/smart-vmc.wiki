@@ -44,7 +44,7 @@ Même sous forme de prototype, le projet répond partiellement mais concrètemen
 
 ## Architecture
 
-Notre système repose sur l'architecture suivante (la documentation simplifiée est disponible [ici](https://github.com/Naz-im/smart-vmc/wiki/Simplified-code-documentation)):
+Notre système repose sur l'architecture suivante (la documentation simplifiée est disponible [ici](https://github.com/Naz-im/smart-vmc/wiki/Simplified-code-documentation) et [manuel utilisateur](https://github.com/Naz-im/smart-vmc/blob/master/docs/manuelUtilisateur.md)):
 
 ESP32 : intelligence embarquée et pilotage matériel
 
