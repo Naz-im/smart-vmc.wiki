@@ -206,6 +206,9 @@ Dans la version actuelle du projet, le système de ventilation est représenté 
 Dans une perspective d’évolution du projet, il serait idéal et préférable d’utiliser des VMC réelles du commerce, conçues pour un usage domestique conforme aux normes de sécurité, de débit d’air et de durabilité.
 
 
+**5. Améliorer la partie sécurité**
+
+Dans la version actuelle du projet, nous sommes passés sur le mode avancé de sécurité (avec potentiomètre branché sur le moteur et PIN 34), il faudra donc rajouter ce dernier physiquement pour assurer le bon fonctionnement du système de sécurité. Le code a été adapté pour prendre en charge ce dernier.
 
 ### Vision à long terme
 
