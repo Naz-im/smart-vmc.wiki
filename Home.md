@@ -137,6 +137,23 @@ Pour valider le bon fonctionnement du projet Smart VMC, nous avons mis en place 
 
 Une documentation complète des tests est disponible [ici](https://github.com/Naz-im/smart-vmc/blob/master/docs/descriptionTests.md).
 
+## Difficultés rencontrées
+
+Nous avons rencontrés plusieurs difficultés tout au long de ce projet
+
+* **Epic Stride : Première expérience complexe**
+
+* Projet de genouillère connectée avec une chercheuse sans vision claire.
+* Manque de définition claire initiale du projet ==> perte de 2 mois.
+* Ajustement constant des objectifs.
+* Communication difficile entre la chercheuse et nous.
+
+* **Smart VMC - Notre projet concret**
+
+La principale difficulté que nous avons rencontrée concerne l'impression 3D. La modélisation 3D a représenté un **véritable défi pour notre équipe**, car nous n’avions pas d’expérience préalable dans ce domaine. Cette phase nous a donc demandé **beaucoup de temps**, aussi bien pour ajuster les dimensions et assurer l’assemblage correct des pièces.
+Malgré ces difficultés, cette étape a été essentielle pour valider le fonctionnement mécanique du prototype et démontrer la faisabilité concrète de notre solution.
+
+
 ## Budget & charge de travail
 
 ### Coût matériel
