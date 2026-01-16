@@ -83,7 +83,9 @@ L'objectif ici est de simplifier au maximum l’onboarding sans câble.
 
 L'image ci-dessous montre l'écran de configuration BLE
 
-![Capture de l'écran de configuration BLE](https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/FirstConnection.png) 
+<p align="center">
+    <img src="https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/FirstConnection.png" alt="First Connection" width="300"/>
+</p>
 
 **2. Mode Automatique**
 
@@ -98,11 +100,15 @@ Il désactive le "Mode Automatique" dans l'application. Il utilise le slider (0�
 
 L'écran de contrôle manuel est représenté par la figure c-dessous.
 
-![Capture de l'écran de contrôle manuel](https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/ManualControl.png) 
+<p align="center">
+    <img src="https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/ManualControl.png" alt="Manual contrôl" width="300"/>
+</p>
 
 Et voici un aperçu de l'onglet **Réglages**.
 
-![Capture de l'écran de réglages](https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/Settings.png) 
+<p align="center">
+    <img src="https://github.com/Naz-im/smart-vmc/blob/master/docs/assets/Settings.png" alt="Settings" width="300"/>
+</p>
 
 ### Vidéo de démonstration
 
