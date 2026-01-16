@@ -44,7 +44,7 @@ Même sous forme de prototype, le projet répond partiellement mais concrètemen
 
 ## Architecture
 
-Notre système repose sur une architecture suivante :
+Notre système repose sur une architecture suivante (la documentation simplifiée est disponible [ici](https://github.com/Naz-im/smart-vmc/wiki/Simplified-code-documentation)):
 ESP32 : intelligence embarquée et pilotage matériel
 Application mobile : interface utilisateur React Native/TypeScript. Communication avec l'ESP32 via des requêtes REST (JSON) et configuration initiale via BLE.
 Firmware : Développé sous PlatformIO (C++). Utilisation de Preferences.h pour la persistence des données
