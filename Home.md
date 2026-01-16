@@ -44,9 +44,12 @@ Même sous forme de prototype, le projet répond partiellement mais concrètemen
 
 ## Architecture
 
-Notre système repose sur une architecture suivante (la documentation simplifiée est disponible [ici](https://github.com/Naz-im/smart-vmc/wiki/Simplified-code-documentation)):
+Notre système repose sur l'architecture suivante (la documentation simplifiée est disponible [ici](https://github.com/Naz-im/smart-vmc/wiki/Simplified-code-documentation)):
+
 ESP32 : intelligence embarquée et pilotage matériel
+
 Application mobile : interface utilisateur React Native/TypeScript. Communication avec l'ESP32 via des requêtes REST (JSON) et configuration initiale via BLE.
+
 Firmware : Développé sous PlatformIO (C++). Utilisation de Preferences.h pour la persistence des données
 
 La communication se fait de la façon suivante : 
@@ -208,7 +211,7 @@ Dans une perspective d’évolution du projet, il serait idéal et préférable 
 
 **5. Finaliser la partie sécurité avancée**
 
-Dans la version actuelle du projet, nous sommes passés sur le mode avancé de sécurité (avec potentiomètre branché sur le moteur et PIN 34), il faudra donc rajouter ce dernier physiquement pour assurer le bon fonctionnement du système de sécurité. Le code a été adapté pour prendre en charge ce dernier.
+Dans la version actuelle du projet, nous avons passé le mode avancé de sécurité (avec potentiomètre branché sur le moteur et PIN 34), il faudra donc rajouter ce dernier physiquement pour assurer le bon fonctionnement du système de sécurité. Le code a été adapté pour prendre en charge ce dernier.
 
 ### Vision à long terme
 
