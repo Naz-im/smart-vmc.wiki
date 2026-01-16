@@ -16,7 +16,7 @@ Notre équipe projet est composé :
 * Vincent Canaguy - Développement Mobile (React Native) & UI/UX Design
 * Tayeb Nazim Djeradi - Lead Firmware & Architecture IoT
 * Aladji Kassoum BINI - Documentation & intégration
-* Yahya Er-Rahmaouy - Modélisation 3D
+* Yahya Er-Rahmaouy - Documentation & Découpage Laser
 
 ## Problématique
 
