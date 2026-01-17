@@ -141,18 +141,21 @@ Une documentation complète des tests est disponible [ici](https://github.com/Na
 
 Nous avons rencontrés plusieurs difficultés tout au long de ce projet
 
-* **Epic Stride : Première expérience complexe**
+* **Première sujet complexe**
 
-* Projet de genouillère connectée avec une chercheuse sans vision claire.
+* Projet de genouillère connectée avec une chercheuse start-up
 * Manque de définition claire initiale du projet ==> perte de 2 mois.
 * Ajustement constant des objectifs.
 * Communication difficile entre la chercheuse et nous.
 
-* **Smart VMC - Notre projet concret**
+* **Impression 3D**
 
-La principale difficulté que nous avons rencontrée concerne l'impression 3D. La modélisation 3D a représenté un **véritable défi pour notre équipe**, car nous n’avions pas d’expérience préalable dans ce domaine. Cette phase nous a donc demandé **beaucoup de temps**, aussi bien pour ajuster les dimensions et assurer l’assemblage correct des pièces.
+La principale difficulté que nous avons rencontrée concerne l'impression 3D. La modélisation 3D a représenté un **véritable défi pour notre équipe**, car nous n’avions pas d’expérience préalable dans ce domaine. Cette phase nous a donc demandé **beaucoup de temps**, aussi bien pour ajuster les dimensions et assurer l’assemblage correct des pièces. Effectivement, nous avons découvert que cette impression n'était pas "magique" mais qu'il fallait prendre en compte que la machine avait besoin d'une base afin de monter ses pièces.
 Malgré ces difficultés, cette étape a été essentielle pour valider le fonctionnement mécanique du prototype et démontrer la faisabilité concrète de notre solution.
 
+* **Changement d'infrastructure**
+
+Durant notre développement, nous avons choisi de changer d'infrastructure en passant d'un backend sur serveur à un backend directement sur l'ESP. Cette décision fût prise dans la volonté d'un système simple en mode "plug and play" qu'un serveur devant tourner sur machine ne permettait pas. Cela nous a demandé une refactorisation complète ainsi qu'une mise en place d'un serveur sur l'ESP.
 
 ## Budget & charge de travail
 
